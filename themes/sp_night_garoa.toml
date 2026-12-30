@@ -13,14 +13,14 @@
 # rest of the theme sits on. `ui.text.focus` is the one place text is allowed
 # above `ui.fg`: it marks the row you are actually on in a picker, and the
 # palette has a measured colour for exactly that rather than a brightened `fg`.
-"ui.background"           = { bg = "#1c1e20" }
-"ui.background.separator" = { fg = "#414346" }
-"ui.text"                 = { fg = "#c7cdd6" }
-"ui.text.focus"           = { fg = "#dae1ea", bg = "#313436", modifiers = ["bold"] }
-"ui.text.inactive"        = { fg = "#767d88" }
-"ui.text.info"            = { fg = "#8d949f" }
-"ui.text.directory"       = { fg = "#7993cb" }
-"ui.window"               = { fg = "#414346" }
+"ui.background"           = { bg = "#141618" }
+"ui.background.separator" = { fg = "#47494c" }
+"ui.text"                 = { fg = "#d0d6df" }
+"ui.text.focus"           = { fg = "#e4eaf3", bg = "#2d2f31", modifiers = ["bold"] }
+"ui.text.inactive"        = { fg = "#838a95" }
+"ui.text.info"            = { fg = "#9ca4af" }
+"ui.text.directory"       = { fg = "#829fdf" }
+"ui.window"               = { fg = "#47494c" }
 
 # ── Mode ─────────────────────────────────────────────────────────────────────
 #
@@ -32,168 +32,168 @@
 #
 # The text inside each cursor is chosen by measured contrast rather than picked,
 # because "dark text on the accent" stops being true the moment a flavour moves.
-"ui.cursor"                 = { fg = "#151719", bg = "#8d949f" }
-"ui.cursor.primary"         = { fg = "#151719", bg = "#e3a068" }
-"ui.cursor.normal"          = { fg = "#151719", bg = "#e3a068" }
-"ui.cursor.insert"          = { fg = "#151719", bg = "#9acaa2" }
-"ui.cursor.select"          = { fg = "#151719", bg = "#7993cb" }
-"ui.cursor.primary.normal"  = { fg = "#151719", bg = "#e3a068" }
-"ui.cursor.primary.insert"  = { fg = "#151719", bg = "#9acaa2" }
-"ui.cursor.primary.select"  = { fg = "#151719", bg = "#7993cb" }
-"ui.cursor.match"           = { fg = "#e7cb8a", modifiers = ["bold"] }
+"ui.cursor"                 = { fg = "#0d0f10", bg = "#9ca4af" }
+"ui.cursor.primary"         = { fg = "#0d0f10", bg = "#f3a562" }
+"ui.cursor.normal"          = { fg = "#0d0f10", bg = "#f3a562" }
+"ui.cursor.insert"          = { fg = "#0d0f10", bg = "#98d4a3" }
+"ui.cursor.select"          = { fg = "#0d0f10", bg = "#829fdf" }
+"ui.cursor.primary.normal"  = { fg = "#0d0f10", bg = "#f3a562" }
+"ui.cursor.primary.insert"  = { fg = "#0d0f10", bg = "#98d4a3" }
+"ui.cursor.primary.select"  = { fg = "#0d0f10", bg = "#829fdf" }
+"ui.cursor.match"           = { fg = "#ebce8a", modifiers = ["bold"] }
 
 # ── Selection ────────────────────────────────────────────────────────────────
 #
 # Helix keeps many selections at once, so the primary one has to be findable
 # among them. It takes *vidro* — glass reflecting the street — and the rest fall
 # back to *concreto*, one step down the same surface ladder.
-"ui.selection"           = { bg = "#26282a" }
-"ui.selection.primary"   = { bg = "#313436" }
-"ui.highlight"           = { bg = "#313436" }
-"ui.highlight.frameline" = { bg = "#26282a" }
+"ui.selection"           = { bg = "#1f2123" }
+"ui.selection.primary"   = { bg = "#2d2f31" }
+"ui.highlight"           = { bg = "#2d2f31" }
+"ui.highlight.frameline" = { bg = "#1f2123" }
 
 # ── Gutter and lines ─────────────────────────────────────────────────────────
 #
 # The gutter is meant to be read past, not at, so the numbers sit at the quietest
 # text step and only the current line comes back up to `ui.fg`.
-"ui.linenr"                  = { fg = "#767d88" }
-"ui.linenr.selected"         = { fg = "#c7cdd6", modifiers = ["bold"] }
-"ui.gutter"                  = { bg = "#1c1e20" }
-"ui.gutter.selected"         = { bg = "#26282a" }
-"ui.cursorline.primary"      = { bg = "#26282a" }
-"ui.cursorline.secondary"    = { bg = "#26282a" }
-"ui.cursorcolumn.primary"    = { bg = "#26282a" }
-"ui.cursorcolumn.secondary"  = { bg = "#26282a" }
+"ui.linenr"                  = { fg = "#838a95" }
+"ui.linenr.selected"         = { fg = "#d0d6df", modifiers = ["bold"] }
+"ui.gutter"                  = { bg = "#141618" }
+"ui.gutter.selected"         = { bg = "#1f2123" }
+"ui.cursorline.primary"      = { bg = "#1f2123" }
+"ui.cursorline.secondary"    = { bg = "#1f2123" }
+"ui.cursorcolumn.primary"    = { bg = "#1f2123" }
+"ui.cursorcolumn.secondary"  = { bg = "#1f2123" }
 
 # ── Statusline and bufferline ────────────────────────────────────────────────
 #
 # The mode block repeats the cursor's hue, which is the point: two places
 # carrying the same fact, never disagreeing, because both resolve the same role.
-"ui.statusline"          = { fg = "#c7cdd6", bg = "#26282a" }
-"ui.statusline.inactive" = { fg = "#767d88", bg = "#151719" }
-"ui.statusline.normal"   = { fg = "#151719", bg = "#e3a068", modifiers = ["bold"] }
-"ui.statusline.insert"   = { fg = "#151719", bg = "#9acaa2", modifiers = ["bold"] }
-"ui.statusline.select"   = { fg = "#151719", bg = "#7993cb", modifiers = ["bold"] }
-"ui.statusline.separator" = { fg = "#414346" }
-"ui.bufferline"            = { fg = "#767d88", bg = "#151719" }
-"ui.bufferline.active"     = { fg = "#c7cdd6", bg = "#26282a", modifiers = ["bold"] }
-"ui.bufferline.background" = { bg = "#151719" }
+"ui.statusline"          = { fg = "#d0d6df", bg = "#1f2123" }
+"ui.statusline.inactive" = { fg = "#838a95", bg = "#0d0f10" }
+"ui.statusline.normal"   = { fg = "#0d0f10", bg = "#f3a562", modifiers = ["bold"] }
+"ui.statusline.insert"   = { fg = "#0d0f10", bg = "#98d4a3", modifiers = ["bold"] }
+"ui.statusline.select"   = { fg = "#0d0f10", bg = "#829fdf", modifiers = ["bold"] }
+"ui.statusline.separator" = { fg = "#47494c" }
+"ui.bufferline"            = { fg = "#838a95", bg = "#0d0f10" }
+"ui.bufferline.active"     = { fg = "#d0d6df", bg = "#1f2123", modifiers = ["bold"] }
+"ui.bufferline.background" = { bg = "#0d0f10" }
 
 # ── Popups, menus and the picker ─────────────────────────────────────────────
 #
 # Anything floating drops to the *vão*, the deepest recess, so it separates from
 # the buffer by depth rather than by a border alone.
-"ui.popup"                        = { fg = "#c7cdd6", bg = "#151719" }
-"ui.popup.info"                   = { fg = "#8d949f", bg = "#151719" }
-"ui.help"                         = { fg = "#c7cdd6", bg = "#151719" }
-"ui.menu"                         = { fg = "#c7cdd6", bg = "#151719" }
-"ui.menu.selected"                = { fg = "#dae1ea", bg = "#313436", modifiers = ["bold"] }
-"ui.menu.scroll"                  = { fg = "#414346", bg = "#26282a" }
-"ui.picker.header"                = { fg = "#8d949f" }
-"ui.picker.header.column"         = { fg = "#8d949f" }
-"ui.picker.header.column.active"  = { fg = "#e3a068", modifiers = ["bold"] }
+"ui.popup"                        = { fg = "#d0d6df", bg = "#0d0f10" }
+"ui.popup.info"                   = { fg = "#9ca4af", bg = "#0d0f10" }
+"ui.help"                         = { fg = "#d0d6df", bg = "#0d0f10" }
+"ui.menu"                         = { fg = "#d0d6df", bg = "#0d0f10" }
+"ui.menu.selected"                = { fg = "#e4eaf3", bg = "#2d2f31", modifiers = ["bold"] }
+"ui.menu.scroll"                  = { fg = "#47494c", bg = "#1f2123" }
+"ui.picker.header"                = { fg = "#9ca4af" }
+"ui.picker.header.column"         = { fg = "#9ca4af" }
+"ui.picker.header.column.active"  = { fg = "#f3a562", modifiers = ["bold"] }
 
 # ── Virtual text ─────────────────────────────────────────────────────────────
 #
 # None of this was typed by the person reading it, so none of it is allowed to
 # compete with what was. Inlay hints in particular sit at the quietest step the
 # palette measures — they annotate code, they are not code.
-"ui.virtual"                       = { fg = "#767d88" }
-"ui.virtual.ruler"                 = { bg = "#26282a" }
-"ui.virtual.whitespace"            = { fg = "#767d88" }
-"ui.virtual.indent-guide"          = { fg = "#414346" }
-"ui.virtual.inlay-hint"            = { fg = "#767d88" }
-"ui.virtual.inlay-hint.parameter"  = { fg = "#767d88" }
-"ui.virtual.inlay-hint.type"       = { fg = "#767d88" }
-"ui.virtual.wrap"                  = { fg = "#414346" }
-"ui.virtual.jump-label"            = { fg = "#e3a068", modifiers = ["bold"] }
+"ui.virtual"                       = { fg = "#838a95" }
+"ui.virtual.ruler"                 = { bg = "#1f2123" }
+"ui.virtual.whitespace"            = { fg = "#838a95" }
+"ui.virtual.indent-guide"          = { fg = "#47494c" }
+"ui.virtual.inlay-hint"            = { fg = "#838a95" }
+"ui.virtual.inlay-hint.parameter"  = { fg = "#838a95" }
+"ui.virtual.inlay-hint.type"       = { fg = "#838a95" }
+"ui.virtual.wrap"                  = { fg = "#47494c" }
+"ui.virtual.jump-label"            = { fg = "#f3a562", modifiers = ["bold"] }
 
-"ui.debug"            = { fg = "#e7cb8a" }
-"ui.debug.breakpoint" = { fg = "#d87676" }
-"ui.debug.active"     = { fg = "#e7cb8a" }
-"tabstop"             = { bg = "#313436" }
+"ui.debug"            = { fg = "#ebce8a" }
+"ui.debug.breakpoint" = { fg = "#ea7f7f" }
+"ui.debug.active"     = { fg = "#ebce8a" }
+"tabstop"             = { bg = "#2d2f31" }
 
 # ── Syntax ───────────────────────────────────────────────────────────────────
 #
 # The same accents every other SP Night port gives these, which is the whole
 # reason the role layer exists: a Rust file in Helix and the same file catted in
 # Ghostty are lit by one decision, made once.
-"attribute" = { fg = "#e7cb8a" }
+"attribute" = { fg = "#ebce8a" }
 
-"type"              = { fg = "#af97d3" }
-"type.builtin"      = { fg = "#e7cb8a" }
-"type.parameter"    = { fg = "#af97d3" }
-"type.enum.variant" = { fg = "#e3a068" }
-"constructor"       = { fg = "#77babf" }
+"type"              = { fg = "#bca1e5" }
+"type.builtin"      = { fg = "#ebce8a" }
+"type.parameter"    = { fg = "#bca1e5" }
+"type.enum.variant" = { fg = "#f3a562" }
+"constructor"       = { fg = "#73c2c8" }
 
-"constant"                  = { fg = "#e3a068" }
-"constant.builtin"          = { fg = "#e3a068" }
-"constant.builtin.boolean"  = { fg = "#e3a068" }
-"constant.character"        = { fg = "#9acaa2" }
-"constant.character.escape" = { fg = "#56b19f" }
-"constant.numeric"          = { fg = "#e3a068" }
-"constant.numeric.integer"  = { fg = "#e3a068" }
-"constant.numeric.float"    = { fg = "#e3a068" }
+"constant"                  = { fg = "#f3a562" }
+"constant.builtin"          = { fg = "#f3a562" }
+"constant.builtin.boolean"  = { fg = "#f3a562" }
+"constant.character"        = { fg = "#98d4a3" }
+"constant.character.escape" = { fg = "#52b7a4" }
+"constant.numeric"          = { fg = "#f3a562" }
+"constant.numeric.integer"  = { fg = "#f3a562" }
+"constant.numeric.float"    = { fg = "#f3a562" }
 
-"string"                = { fg = "#9acaa2" }
-"string.regexp"         = { fg = "#56b19f" }
-"string.special"        = { fg = "#56b19f" }
-"string.special.path"   = { fg = "#56b19f" }
-"string.special.symbol" = { fg = "#e3a068" }
+"string"                = { fg = "#98d4a3" }
+"string.regexp"         = { fg = "#52b7a4" }
+"string.special"        = { fg = "#52b7a4" }
+"string.special.path"   = { fg = "#52b7a4" }
+"string.special.symbol" = { fg = "#f3a562" }
 # A URL in source is the same thing as a URL in Markdown, so it takes the link
 # role rather than the string one, and gets the underline that makes it look
 # clickable.
-"string.special.url" = { fg = "#7993cb", underline = { style = "line" } }
+"string.special.url" = { fg = "#829fdf", underline = { style = "line" } }
 
-"comment"                     = { fg = "#8d949f", modifiers = ["italic"] }
-"comment.line"                = { fg = "#8d949f", modifiers = ["italic"] }
-"comment.block"               = { fg = "#8d949f", modifiers = ["italic"] }
-"comment.line.documentation"  = { fg = "#8d949f", modifiers = ["italic"] }
-"comment.block.documentation" = { fg = "#8d949f", modifiers = ["italic"] }
+"comment"                     = { fg = "#9ca4af", modifiers = ["italic"] }
+"comment.line"                = { fg = "#9ca4af", modifiers = ["italic"] }
+"comment.block"               = { fg = "#9ca4af", modifiers = ["italic"] }
+"comment.line.documentation"  = { fg = "#9ca4af", modifiers = ["italic"] }
+"comment.block.documentation" = { fg = "#9ca4af", modifiers = ["italic"] }
 # Code the compiler has told you is dead. It is still a comment's job to be
 # quiet, but this one has a reason to be quieter.
-"comment.unused" = { fg = "#767d88", modifiers = ["italic"] }
+"comment.unused" = { fg = "#838a95", modifiers = ["italic"] }
 
-"variable"                     = { fg = "#c7cdd6" }
-"variable.builtin"             = { fg = "#e7cb8a" }
-"variable.parameter"           = { fg = "#56b19f" }
-"variable.other.member"        = { fg = "#c7cdd6" }
-"variable.other.member.private" = { fg = "#c7cdd6" }
+"variable"                     = { fg = "#d0d6df" }
+"variable.builtin"             = { fg = "#ebce8a" }
+"variable.parameter"           = { fg = "#52b7a4" }
+"variable.other.member"        = { fg = "#d0d6df" }
+"variable.other.member.private" = { fg = "#d0d6df" }
 
-"label" = { fg = "#e7cb8a" }
+"label" = { fg = "#ebce8a" }
 
-"punctuation"           = { fg = "#8d949f" }
-"punctuation.delimiter" = { fg = "#8d949f" }
-"punctuation.bracket"   = { fg = "#8d949f" }
-"punctuation.special"   = { fg = "#56b19f" }
+"punctuation"           = { fg = "#9ca4af" }
+"punctuation.delimiter" = { fg = "#9ca4af" }
+"punctuation.bracket"   = { fg = "#9ca4af" }
+"punctuation.special"   = { fg = "#52b7a4" }
 
-"keyword"                     = { fg = "#7993cb" }
-"keyword.control"             = { fg = "#7993cb" }
-"keyword.control.conditional" = { fg = "#7993cb" }
-"keyword.control.repeat"      = { fg = "#7993cb" }
-"keyword.control.import"      = { fg = "#7993cb" }
-"keyword.control.return"      = { fg = "#7993cb" }
-"keyword.control.exception"   = { fg = "#7993cb" }
-"keyword.operator"            = { fg = "#77babf" }
-"keyword.directive"           = { fg = "#56b19f" }
-"keyword.function"            = { fg = "#7993cb" }
-"keyword.storage"             = { fg = "#7993cb" }
-"keyword.storage.type"        = { fg = "#7993cb" }
-"keyword.storage.modifier"    = { fg = "#7993cb" }
+"keyword"                     = { fg = "#829fdf" }
+"keyword.control"             = { fg = "#829fdf" }
+"keyword.control.conditional" = { fg = "#829fdf" }
+"keyword.control.repeat"      = { fg = "#829fdf" }
+"keyword.control.import"      = { fg = "#829fdf" }
+"keyword.control.return"      = { fg = "#829fdf" }
+"keyword.control.exception"   = { fg = "#829fdf" }
+"keyword.operator"            = { fg = "#73c2c8" }
+"keyword.directive"           = { fg = "#52b7a4" }
+"keyword.function"            = { fg = "#829fdf" }
+"keyword.storage"             = { fg = "#829fdf" }
+"keyword.storage.type"        = { fg = "#829fdf" }
+"keyword.storage.modifier"    = { fg = "#829fdf" }
 
-"operator" = { fg = "#77babf" }
+"operator" = { fg = "#73c2c8" }
 
-"function"                = { fg = "#77babf" }
-"function.builtin"        = { fg = "#e7cb8a" }
-"function.method"         = { fg = "#77babf" }
-"function.method.private" = { fg = "#77babf" }
-"function.macro"          = { fg = "#56b19f" }
-"function.special"        = { fg = "#56b19f" }
+"function"                = { fg = "#73c2c8" }
+"function.builtin"        = { fg = "#ebce8a" }
+"function.method"         = { fg = "#73c2c8" }
+"function.method.private" = { fg = "#73c2c8" }
+"function.macro"          = { fg = "#52b7a4" }
+"function.special"        = { fg = "#52b7a4" }
 
-"tag"         = { fg = "#d87676" }
-"tag.builtin" = { fg = "#d87676" }
-"namespace"   = { fg = "#af97d3" }
-"special"     = { fg = "#56b19f" }
+"tag"         = { fg = "#ea7f7f" }
+"tag.builtin" = { fg = "#ea7f7f" }
+"namespace"   = { fg = "#bca1e5" }
+"special"     = { fg = "#52b7a4" }
 
 # ── Markup ───────────────────────────────────────────────────────────────────
 #
@@ -201,71 +201,71 @@
 # indentation carries the rest, so the level is already legible — inventing a
 # six-step colour ladder would mean assigning meaning to hues that do not have
 # it, and this project does not ship a colour nobody measured.
-"markup.heading"        = { fg = "#e3a068", modifiers = ["bold"] }
-"markup.heading.marker" = { fg = "#767d88" }
-"markup.heading.1" = { fg = "#e3a068", modifiers = ["bold"] }
-"markup.heading.2" = { fg = "#e3a068", modifiers = ["bold"] }
-"markup.heading.3" = { fg = "#e3a068", modifiers = ["bold"] }
-"markup.heading.4" = { fg = "#e3a068", modifiers = ["bold"] }
-"markup.heading.5" = { fg = "#e3a068", modifiers = ["bold"] }
-"markup.heading.6" = { fg = "#e3a068", modifiers = ["bold"] }
+"markup.heading"        = { fg = "#f3a562", modifiers = ["bold"] }
+"markup.heading.marker" = { fg = "#838a95" }
+"markup.heading.1" = { fg = "#f3a562", modifiers = ["bold"] }
+"markup.heading.2" = { fg = "#f3a562", modifiers = ["bold"] }
+"markup.heading.3" = { fg = "#f3a562", modifiers = ["bold"] }
+"markup.heading.4" = { fg = "#f3a562", modifiers = ["bold"] }
+"markup.heading.5" = { fg = "#f3a562", modifiers = ["bold"] }
+"markup.heading.6" = { fg = "#f3a562", modifiers = ["bold"] }
 
-"markup.list"            = { fg = "#7993cb" }
-"markup.list.unnumbered" = { fg = "#7993cb" }
-"markup.list.numbered"   = { fg = "#7993cb" }
-"markup.list.checked"    = { fg = "#9acaa2" }
-"markup.list.unchecked"  = { fg = "#767d88" }
+"markup.list"            = { fg = "#829fdf" }
+"markup.list.unnumbered" = { fg = "#829fdf" }
+"markup.list.numbered"   = { fg = "#829fdf" }
+"markup.list.checked"    = { fg = "#98d4a3" }
+"markup.list.unchecked"  = { fg = "#838a95" }
 
-"markup.bold"          = { fg = "#dae1ea", modifiers = ["bold"] }
+"markup.bold"          = { fg = "#e4eaf3", modifiers = ["bold"] }
 "markup.italic"        = { modifiers = ["italic"] }
-"markup.strikethrough" = { fg = "#767d88", modifiers = ["crossed_out"] }
+"markup.strikethrough" = { fg = "#838a95", modifiers = ["crossed_out"] }
 
-"markup.link.url"   = { fg = "#7993cb", underline = { style = "line" } }
-"markup.link.label" = { fg = "#9acaa2" }
-"markup.link.text"  = { fg = "#7993cb" }
+"markup.link.url"   = { fg = "#829fdf", underline = { style = "line" } }
+"markup.link.label" = { fg = "#98d4a3" }
+"markup.link.text"  = { fg = "#829fdf" }
 
-"markup.quote"      = { fg = "#8d949f", modifiers = ["italic"] }
-"markup.raw"        = { fg = "#9acaa2" }
-"markup.raw.inline" = { fg = "#9acaa2" }
-"markup.raw.block"  = { fg = "#9acaa2" }
+"markup.quote"      = { fg = "#9ca4af", modifiers = ["italic"] }
+"markup.raw"        = { fg = "#98d4a3" }
+"markup.raw.inline" = { fg = "#98d4a3" }
+"markup.raw.block"  = { fg = "#98d4a3" }
 
 # The same markup rendered inside a completion or hover popup, which sits on the
 # float surface rather than on the buffer.
-"markup.normal.completion"     = { fg = "#c7cdd6" }
-"markup.normal.hover"          = { fg = "#c7cdd6" }
-"markup.heading.completion"    = { fg = "#e3a068", modifiers = ["bold"] }
-"markup.heading.hover"         = { fg = "#e3a068", modifiers = ["bold"] }
-"markup.raw.inline.completion" = { fg = "#9acaa2" }
-"markup.raw.inline.hover"      = { fg = "#9acaa2" }
+"markup.normal.completion"     = { fg = "#d0d6df" }
+"markup.normal.hover"          = { fg = "#d0d6df" }
+"markup.heading.completion"    = { fg = "#f3a562", modifiers = ["bold"] }
+"markup.heading.hover"         = { fg = "#f3a562", modifiers = ["bold"] }
+"markup.raw.inline.completion" = { fg = "#98d4a3" }
+"markup.raw.inline.hover"      = { fg = "#98d4a3" }
 
 # ── Diagnostics ──────────────────────────────────────────────────────────────
 #
 # Undercurled rather than recoloured. A diagnostic is a claim about code, not a
 # reason to repaint it — losing the syntax colour under an error would hide the
 # thing you are being asked to look at.
-"diagnostic"             = { underline = { color = "#767d88", style = "curl" } }
-"diagnostic.error"       = { underline = { color = "#d87676", style = "curl" } }
-"diagnostic.warning"     = { underline = { color = "#e7cb8a", style = "curl" } }
-"diagnostic.info"        = { underline = { color = "#7993cb", style = "curl" } }
-"diagnostic.hint"        = { underline = { color = "#77babf", style = "curl" } }
-"diagnostic.unnecessary" = { fg = "#767d88", modifiers = ["dim"] }
-"diagnostic.deprecated"  = { fg = "#767d88", modifiers = ["crossed_out"] }
+"diagnostic"             = { underline = { color = "#838a95", style = "curl" } }
+"diagnostic.error"       = { underline = { color = "#ea7f7f", style = "curl" } }
+"diagnostic.warning"     = { underline = { color = "#ebce8a", style = "curl" } }
+"diagnostic.info"        = { underline = { color = "#829fdf", style = "curl" } }
+"diagnostic.hint"        = { underline = { color = "#73c2c8", style = "curl" } }
+"diagnostic.unnecessary" = { fg = "#838a95", modifiers = ["dim"] }
+"diagnostic.deprecated"  = { fg = "#838a95", modifiers = ["crossed_out"] }
 
 # The gutter signs, which do carry the colour — that is the whole job there.
-"error"   = { fg = "#d87676" }
-"warning" = { fg = "#e7cb8a" }
-"info"    = { fg = "#7993cb" }
-"hint"    = { fg = "#77babf" }
+"error"   = { fg = "#ea7f7f" }
+"warning" = { fg = "#ebce8a" }
+"info"    = { fg = "#829fdf" }
+"hint"    = { fg = "#73c2c8" }
 
 # ── Diff ─────────────────────────────────────────────────────────────────────
 #
 # The git roles, so the gutter here reads the same as `eza --git` and everything
 # else in the toolchain.
-"diff.plus"           = { fg = "#9acaa2" }
-"diff.plus.gutter"    = { fg = "#9acaa2" }
-"diff.minus"          = { fg = "#d87676" }
-"diff.minus.gutter"   = { fg = "#d87676" }
-"diff.delta"          = { fg = "#e7cb8a" }
-"diff.delta.moved"    = { fg = "#e7cb8a" }
-"diff.delta.conflict" = { fg = "#d87676" }
-"diff.delta.gutter"   = { fg = "#e7cb8a" }
+"diff.plus"           = { fg = "#98d4a3" }
+"diff.plus.gutter"    = { fg = "#98d4a3" }
+"diff.minus"          = { fg = "#ea7f7f" }
+"diff.minus.gutter"   = { fg = "#ea7f7f" }
+"diff.delta"          = { fg = "#ebce8a" }
+"diff.delta.moved"    = { fg = "#ebce8a" }
+"diff.delta.conflict" = { fg = "#ea7f7f" }
+"diff.delta.gutter"   = { fg = "#ebce8a" }

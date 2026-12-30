@@ -17,9 +17,9 @@
 "ui.background.separator" = { fg = "#323733" }
 "ui.text"                 = { fg = "#d3dad5" }
 "ui.text.focus"           = { fg = "#e7eee9", bg = "#202622", modifiers = ["bold"] }
-"ui.text.inactive"        = { fg = "#707471" }
-"ui.text.info"            = { fg = "#868b87" }
-"ui.text.directory"       = { fg = "#6e92de" }
+"ui.text.inactive"        = { fg = "#838784" }
+"ui.text.info"            = { fg = "#9ca19d" }
+"ui.text.directory"       = { fg = "#789dea" }
 "ui.window"               = { fg = "#323733" }
 
 # ── Mode ─────────────────────────────────────────────────────────────────────
@@ -32,14 +32,14 @@
 #
 # The text inside each cursor is chosen by measured contrast rather than picked,
 # because "dark text on the accent" stops being true the moment a flavour moves.
-"ui.cursor"                 = { fg = "#050806", bg = "#868b87" }
+"ui.cursor"                 = { fg = "#050806", bg = "#9ca19d" }
 "ui.cursor.primary"         = { fg = "#050806", bg = "#f2984a" }
 "ui.cursor.normal"          = { fg = "#050806", bg = "#f2984a" }
 "ui.cursor.insert"          = { fg = "#050806", bg = "#79d488" }
-"ui.cursor.select"          = { fg = "#050806", bg = "#6e92de" }
+"ui.cursor.select"          = { fg = "#050806", bg = "#789dea" }
 "ui.cursor.primary.normal"  = { fg = "#050806", bg = "#f2984a" }
 "ui.cursor.primary.insert"  = { fg = "#050806", bg = "#79d488" }
-"ui.cursor.primary.select"  = { fg = "#050806", bg = "#6e92de" }
+"ui.cursor.primary.select"  = { fg = "#050806", bg = "#789dea" }
 "ui.cursor.match"           = { fg = "#f5c66b", modifiers = ["bold"] }
 
 # ── Selection ────────────────────────────────────────────────────────────────
@@ -56,7 +56,7 @@
 #
 # The gutter is meant to be read past, not at, so the numbers sit at the quietest
 # text step and only the current line comes back up to `ui.fg`.
-"ui.linenr"                  = { fg = "#707471" }
+"ui.linenr"                  = { fg = "#838784" }
 "ui.linenr.selected"         = { fg = "#d3dad5", modifiers = ["bold"] }
 "ui.gutter"                  = { bg = "#0c100d" }
 "ui.gutter.selected"         = { bg = "#151a17" }
@@ -70,12 +70,12 @@
 # The mode block repeats the cursor's hue, which is the point: two places
 # carrying the same fact, never disagreeing, because both resolve the same role.
 "ui.statusline"          = { fg = "#d3dad5", bg = "#151a17" }
-"ui.statusline.inactive" = { fg = "#707471", bg = "#050806" }
+"ui.statusline.inactive" = { fg = "#838784", bg = "#050806" }
 "ui.statusline.normal"   = { fg = "#050806", bg = "#f2984a", modifiers = ["bold"] }
 "ui.statusline.insert"   = { fg = "#050806", bg = "#79d488", modifiers = ["bold"] }
-"ui.statusline.select"   = { fg = "#050806", bg = "#6e92de", modifiers = ["bold"] }
+"ui.statusline.select"   = { fg = "#050806", bg = "#789dea", modifiers = ["bold"] }
 "ui.statusline.separator" = { fg = "#323733" }
-"ui.bufferline"            = { fg = "#707471", bg = "#050806" }
+"ui.bufferline"            = { fg = "#838784", bg = "#050806" }
 "ui.bufferline.active"     = { fg = "#d3dad5", bg = "#151a17", modifiers = ["bold"] }
 "ui.bufferline.background" = { bg = "#050806" }
 
@@ -84,13 +84,13 @@
 # Anything floating drops to the *vão*, the deepest recess, so it separates from
 # the buffer by depth rather than by a border alone.
 "ui.popup"                        = { fg = "#d3dad5", bg = "#050806" }
-"ui.popup.info"                   = { fg = "#868b87", bg = "#050806" }
+"ui.popup.info"                   = { fg = "#9ca19d", bg = "#050806" }
 "ui.help"                         = { fg = "#d3dad5", bg = "#050806" }
 "ui.menu"                         = { fg = "#d3dad5", bg = "#050806" }
 "ui.menu.selected"                = { fg = "#e7eee9", bg = "#202622", modifiers = ["bold"] }
 "ui.menu.scroll"                  = { fg = "#323733", bg = "#151a17" }
-"ui.picker.header"                = { fg = "#868b87" }
-"ui.picker.header.column"         = { fg = "#868b87" }
+"ui.picker.header"                = { fg = "#9ca19d" }
+"ui.picker.header.column"         = { fg = "#9ca19d" }
 "ui.picker.header.column.active"  = { fg = "#f2984a", modifiers = ["bold"] }
 
 # ── Virtual text ─────────────────────────────────────────────────────────────
@@ -98,18 +98,18 @@
 # None of this was typed by the person reading it, so none of it is allowed to
 # compete with what was. Inlay hints in particular sit at the quietest step the
 # palette measures — they annotate code, they are not code.
-"ui.virtual"                       = { fg = "#707471" }
+"ui.virtual"                       = { fg = "#838784" }
 "ui.virtual.ruler"                 = { bg = "#151a17" }
-"ui.virtual.whitespace"            = { fg = "#707471" }
+"ui.virtual.whitespace"            = { fg = "#838784" }
 "ui.virtual.indent-guide"          = { fg = "#323733" }
-"ui.virtual.inlay-hint"            = { fg = "#707471" }
-"ui.virtual.inlay-hint.parameter"  = { fg = "#707471" }
-"ui.virtual.inlay-hint.type"       = { fg = "#707471" }
+"ui.virtual.inlay-hint"            = { fg = "#838784" }
+"ui.virtual.inlay-hint.parameter"  = { fg = "#838784" }
+"ui.virtual.inlay-hint.type"       = { fg = "#838784" }
 "ui.virtual.wrap"                  = { fg = "#323733" }
 "ui.virtual.jump-label"            = { fg = "#f2984a", modifiers = ["bold"] }
 
 "ui.debug"            = { fg = "#f5c66b" }
-"ui.debug.breakpoint" = { fg = "#ea5d5d" }
+"ui.debug.breakpoint" = { fg = "#ea7774" }
 "ui.debug.active"     = { fg = "#f5c66b" }
 "tabstop"             = { bg = "#202622" }
 
@@ -120,9 +120,9 @@
 # Ghostty are lit by one decision, made once.
 "attribute" = { fg = "#f5c66b" }
 
-"type"              = { fg = "#b094e2" }
+"type"              = { fg = "#b99eea" }
 "type.builtin"      = { fg = "#f5c66b" }
-"type.parameter"    = { fg = "#b094e2" }
+"type.parameter"    = { fg = "#b99eea" }
 "type.enum.variant" = { fg = "#f2984a" }
 "constructor"       = { fg = "#60bfb8" }
 
@@ -143,16 +143,16 @@
 # A URL in source is the same thing as a URL in Markdown, so it takes the link
 # role rather than the string one, and gets the underline that makes it look
 # clickable.
-"string.special.url" = { fg = "#6e92de", underline = { style = "line" } }
+"string.special.url" = { fg = "#789dea", underline = { style = "line" } }
 
-"comment"                     = { fg = "#868b87", modifiers = ["italic"] }
-"comment.line"                = { fg = "#868b87", modifiers = ["italic"] }
-"comment.block"               = { fg = "#868b87", modifiers = ["italic"] }
-"comment.line.documentation"  = { fg = "#868b87", modifiers = ["italic"] }
-"comment.block.documentation" = { fg = "#868b87", modifiers = ["italic"] }
+"comment"                     = { fg = "#9ca19d", modifiers = ["italic"] }
+"comment.line"                = { fg = "#9ca19d", modifiers = ["italic"] }
+"comment.block"               = { fg = "#9ca19d", modifiers = ["italic"] }
+"comment.line.documentation"  = { fg = "#9ca19d", modifiers = ["italic"] }
+"comment.block.documentation" = { fg = "#9ca19d", modifiers = ["italic"] }
 # Code the compiler has told you is dead. It is still a comment's job to be
 # quiet, but this one has a reason to be quieter.
-"comment.unused" = { fg = "#707471", modifiers = ["italic"] }
+"comment.unused" = { fg = "#838784", modifiers = ["italic"] }
 
 "variable"                     = { fg = "#d3dad5" }
 "variable.builtin"             = { fg = "#f5c66b" }
@@ -162,24 +162,24 @@
 
 "label" = { fg = "#f5c66b" }
 
-"punctuation"           = { fg = "#868b87" }
-"punctuation.delimiter" = { fg = "#868b87" }
-"punctuation.bracket"   = { fg = "#868b87" }
+"punctuation"           = { fg = "#9ca19d" }
+"punctuation.delimiter" = { fg = "#9ca19d" }
+"punctuation.bracket"   = { fg = "#9ca19d" }
 "punctuation.special"   = { fg = "#05b89e" }
 
-"keyword"                     = { fg = "#6e92de" }
-"keyword.control"             = { fg = "#6e92de" }
-"keyword.control.conditional" = { fg = "#6e92de" }
-"keyword.control.repeat"      = { fg = "#6e92de" }
-"keyword.control.import"      = { fg = "#6e92de" }
-"keyword.control.return"      = { fg = "#6e92de" }
-"keyword.control.exception"   = { fg = "#6e92de" }
+"keyword"                     = { fg = "#789dea" }
+"keyword.control"             = { fg = "#789dea" }
+"keyword.control.conditional" = { fg = "#789dea" }
+"keyword.control.repeat"      = { fg = "#789dea" }
+"keyword.control.import"      = { fg = "#789dea" }
+"keyword.control.return"      = { fg = "#789dea" }
+"keyword.control.exception"   = { fg = "#789dea" }
 "keyword.operator"            = { fg = "#60bfb8" }
 "keyword.directive"           = { fg = "#05b89e" }
-"keyword.function"            = { fg = "#6e92de" }
-"keyword.storage"             = { fg = "#6e92de" }
-"keyword.storage.type"        = { fg = "#6e92de" }
-"keyword.storage.modifier"    = { fg = "#6e92de" }
+"keyword.function"            = { fg = "#789dea" }
+"keyword.storage"             = { fg = "#789dea" }
+"keyword.storage.type"        = { fg = "#789dea" }
+"keyword.storage.modifier"    = { fg = "#789dea" }
 
 "operator" = { fg = "#60bfb8" }
 
@@ -190,9 +190,9 @@
 "function.macro"          = { fg = "#05b89e" }
 "function.special"        = { fg = "#05b89e" }
 
-"tag"         = { fg = "#ea5d5d" }
-"tag.builtin" = { fg = "#ea5d5d" }
-"namespace"   = { fg = "#b094e2" }
+"tag"         = { fg = "#ea7774" }
+"tag.builtin" = { fg = "#ea7774" }
+"namespace"   = { fg = "#b99eea" }
 "special"     = { fg = "#05b89e" }
 
 # ── Markup ───────────────────────────────────────────────────────────────────
@@ -202,7 +202,7 @@
 # six-step colour ladder would mean assigning meaning to hues that do not have
 # it, and this project does not ship a colour nobody measured.
 "markup.heading"        = { fg = "#f2984a", modifiers = ["bold"] }
-"markup.heading.marker" = { fg = "#707471" }
+"markup.heading.marker" = { fg = "#838784" }
 "markup.heading.1" = { fg = "#f2984a", modifiers = ["bold"] }
 "markup.heading.2" = { fg = "#f2984a", modifiers = ["bold"] }
 "markup.heading.3" = { fg = "#f2984a", modifiers = ["bold"] }
@@ -210,21 +210,21 @@
 "markup.heading.5" = { fg = "#f2984a", modifiers = ["bold"] }
 "markup.heading.6" = { fg = "#f2984a", modifiers = ["bold"] }
 
-"markup.list"            = { fg = "#6e92de" }
-"markup.list.unnumbered" = { fg = "#6e92de" }
-"markup.list.numbered"   = { fg = "#6e92de" }
+"markup.list"            = { fg = "#789dea" }
+"markup.list.unnumbered" = { fg = "#789dea" }
+"markup.list.numbered"   = { fg = "#789dea" }
 "markup.list.checked"    = { fg = "#79d488" }
-"markup.list.unchecked"  = { fg = "#707471" }
+"markup.list.unchecked"  = { fg = "#838784" }
 
 "markup.bold"          = { fg = "#e7eee9", modifiers = ["bold"] }
 "markup.italic"        = { modifiers = ["italic"] }
-"markup.strikethrough" = { fg = "#707471", modifiers = ["crossed_out"] }
+"markup.strikethrough" = { fg = "#838784", modifiers = ["crossed_out"] }
 
-"markup.link.url"   = { fg = "#6e92de", underline = { style = "line" } }
+"markup.link.url"   = { fg = "#789dea", underline = { style = "line" } }
 "markup.link.label" = { fg = "#79d488" }
-"markup.link.text"  = { fg = "#6e92de" }
+"markup.link.text"  = { fg = "#789dea" }
 
-"markup.quote"      = { fg = "#868b87", modifiers = ["italic"] }
+"markup.quote"      = { fg = "#9ca19d", modifiers = ["italic"] }
 "markup.raw"        = { fg = "#79d488" }
 "markup.raw.inline" = { fg = "#79d488" }
 "markup.raw.block"  = { fg = "#79d488" }
@@ -243,18 +243,18 @@
 # Undercurled rather than recoloured. A diagnostic is a claim about code, not a
 # reason to repaint it — losing the syntax colour under an error would hide the
 # thing you are being asked to look at.
-"diagnostic"             = { underline = { color = "#707471", style = "curl" } }
-"diagnostic.error"       = { underline = { color = "#ea5d5d", style = "curl" } }
+"diagnostic"             = { underline = { color = "#838784", style = "curl" } }
+"diagnostic.error"       = { underline = { color = "#ea7774", style = "curl" } }
 "diagnostic.warning"     = { underline = { color = "#f5c66b", style = "curl" } }
-"diagnostic.info"        = { underline = { color = "#6e92de", style = "curl" } }
+"diagnostic.info"        = { underline = { color = "#789dea", style = "curl" } }
 "diagnostic.hint"        = { underline = { color = "#60bfb8", style = "curl" } }
-"diagnostic.unnecessary" = { fg = "#707471", modifiers = ["dim"] }
-"diagnostic.deprecated"  = { fg = "#707471", modifiers = ["crossed_out"] }
+"diagnostic.unnecessary" = { fg = "#838784", modifiers = ["dim"] }
+"diagnostic.deprecated"  = { fg = "#838784", modifiers = ["crossed_out"] }
 
 # The gutter signs, which do carry the colour — that is the whole job there.
-"error"   = { fg = "#ea5d5d" }
+"error"   = { fg = "#ea7774" }
 "warning" = { fg = "#f5c66b" }
-"info"    = { fg = "#6e92de" }
+"info"    = { fg = "#789dea" }
 "hint"    = { fg = "#60bfb8" }
 
 # ── Diff ─────────────────────────────────────────────────────────────────────
@@ -263,9 +263,9 @@
 # else in the toolchain.
 "diff.plus"           = { fg = "#79d488" }
 "diff.plus.gutter"    = { fg = "#79d488" }
-"diff.minus"          = { fg = "#ea5d5d" }
-"diff.minus.gutter"   = { fg = "#ea5d5d" }
+"diff.minus"          = { fg = "#ea7774" }
+"diff.minus.gutter"   = { fg = "#ea7774" }
 "diff.delta"          = { fg = "#f5c66b" }
 "diff.delta.moved"    = { fg = "#f5c66b" }
-"diff.delta.conflict" = { fg = "#ea5d5d" }
+"diff.delta.conflict" = { fg = "#ea7774" }
 "diff.delta.gutter"   = { fg = "#f5c66b" }
